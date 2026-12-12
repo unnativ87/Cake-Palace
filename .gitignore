@@ -1,0 +1,43 @@
+# Java and Maven
+**/target/
+**/bin/
+*.class
+*.jar
+
+# React and Node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# IDE files
+**/.settings/
+**/.classpath
+**/.project
+**/.idea/
+**/.vscode/
+
+# Backup and temporary files
+*.bak
+*.bak-*
+*.backup
+*.log
+*.tmp
+style-before-image-fix.css
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Database dumps
+*.dmp
+*.db
+*.sqlite
